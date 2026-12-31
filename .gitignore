@@ -1,0 +1,40 @@
+# -------------------------
+# 编译输出
+# -------------------------
+/[Bb]in/
+/[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+
+# -------------------------
+# Visual Studio
+# -------------------------
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+# -------------------------
+# 日志和临时文件
+# -------------------------
+logs/
+*.log
+
+
+# -------------------------
+# NuGet
+# -------------------------
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+
+# 忽略 .codebuddy 文件夹及其全部内容
+.codebuddy/
+
+# 忽略本地接口性能测试项目（不提交版本库）
+/tests/ApiPerformance.Tests/
+tests/
